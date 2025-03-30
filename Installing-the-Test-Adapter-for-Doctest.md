@@ -1,4 +1,3 @@
-# Installing Test Adapter for Doctest
 You can install this test adapter using any of the following methods:
 
 ### Visual Studio Extension Manager
