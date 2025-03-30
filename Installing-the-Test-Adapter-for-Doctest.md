@@ -1,20 +1,20 @@
 You can install this test adapter using any of the following methods:
 
-### Visual Studio Extension Manager
+## Visual Studio Extension Manager
 ![image](https://github.com/user-attachments/assets/c3848e96-fdf0-49b4-8f89-c968db107d32)
 1. In visual studio, go to *Extensions* -> *Manage Extensions* and in the browse tab search for *Test Adapter for Doctest*.
 2. Click on *Install*.
 
-### Visual Studio Marketplace
+## Visual Studio Marketplace
 ![image](https://github.com/user-attachments/assets/d0f7c046-c57b-4c70-84e2-05113a95c72e)
 1. Go to the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=JaseMottershead.testadapterfordoctest).
 2. Click on *Download* and install the vsix file.
 
-### Release
+## Release
 1. Go to the [GitHub Releases](https://github.com/comfyjase/DoctestTestAdapter/releases) for this repository.
 2. Find which ever released version you want to install and look under the *Assets* section and click on the `.vsix` file to download it and then you can install it.
 
-### Developer Builds
+## Developer Builds
 This can be useful if you want to use a version of this test adapter built from commits from dev branch.
 > [!NOTE]  
 > Since the dev branch is used for active development there may be stability issues if you use any builds from dev.  
